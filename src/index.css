@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-display: 'Italiana', serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: #f8f4ed; font-family: var(--font-sans); }
+  button, a { cursor: pointer; }
+}
+
+@layer components {
+  .eyebrow { font-size: 0.625rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; }
+  .textile-band {
+    background-color: #efe2d0;
+    background-image:
+      linear-gradient(45deg, rgba(134, 84, 46, 0.035) 25%, transparent 25%),
+      linear-gradient(-45deg, rgba(134, 84, 46, 0.035) 25%, transparent 25%);
+    background-size: 20px 20px;
+  }
+  .textile-panel {
+    background-image:
+      linear-gradient(135deg, rgba(255, 255, 255, 0.08) 25%, transparent 25%),
+      linear-gradient(315deg, rgba(91, 54, 29, 0.06) 25%, transparent 25%);
+    background-size: 28px 28px;
+  }
+}
