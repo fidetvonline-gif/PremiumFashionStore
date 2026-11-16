@@ -63,6 +63,24 @@ export default function App() {
 
       <section id="collections" className="grid bg-[#b78967] md:grid-cols-2"><div className="min-h-[560px] overflow-hidden"><img src="https://images.unsplash.com/photo-1783038312854-f84ae9a0cc2f?auto=format&fit=crop&w=1200&q=85" alt="Elaborate Nigerian gele and ceremonial attire" loading="lazy" className="h-full w-full object-cover transition duration-700 hover:scale-[1.02]" /></div><div className="textile-panel flex items-center px-8 py-20 md:px-16 lg:px-24"><div className="max-w-md"><p className="eyebrow text-[#56351f]">The celebration edit</p><h2 className="font-display mt-4 text-5xl leading-none md:text-6xl">Owambe,<br />reimagined</h2><p className="mt-7 text-sm leading-7 text-[#4c3528]">Statement gele, handwoven aso-oke and refined occasionwear created for entrances that become memories.</p><a href="#new" className="mt-9 inline-flex items-center gap-8 border-b border-stone-900 pb-2 text-xs font-semibold tracking-[0.16em] uppercase">Shop occasionwear <ArrowRight size={16} /></a></div></div></section>
 
+      <section className="mx-auto max-w-[1440px] px-5 py-20 md:px-10 md:py-28">
+        <div className="mb-10 text-center">
+          <p className="eyebrow text-[#7a5132]">Inside Style Hub</p>
+          <h2 className="font-display mt-3 text-4xl md:text-5xl">The story in motion</h2>
+        </div>
+        <div className="aspect-video overflow-hidden bg-stone-900 shadow-[0_24px_70px_-32px_rgba(55,37,21,0.65)]">
+          <iframe
+            className="h-full w-full"
+            src="https://www.youtube.com/embed/m-m2cYWTOlw?si=DpgcLCohMrgZfaI9"
+            title="Style Hub fashion video"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </div>
+      </section>
+
       <section className="relative mx-auto max-w-[1440px] overflow-hidden px-5 py-20 text-center md:px-10 md:py-28"><span className="font-display absolute top-5 left-1/2 -translate-x-1/2 text-[10rem] leading-none text-[#b17b4a]/8">“</span><p className="eyebrow text-[#7a5132]">Our philosophy</p><blockquote className="font-display relative mx-auto mt-6 max-w-4xl text-3xl leading-tight md:text-5xl">“Nigerian craft, told with a modern voice — made proudly, worn boldly.”</blockquote></section>
 
       <section className="textile-band border-y border-[#9a6c42]/20 px-5 py-20"><div className="mx-auto max-w-xl text-center"><p className="eyebrow text-[#7a5132]">Private access</p><h2 className="font-display mt-3 text-4xl">Join the Style Hub circle</h2><p className="mt-4 text-sm text-stone-600">New arrivals, private previews and stories from our atelier.</p><form className="mt-8 flex border-b border-stone-900" onSubmit={(event) => event.preventDefault()}><input type="email" required aria-label="Email address" placeholder="Your email address" className="min-w-0 flex-1 bg-transparent py-3 text-sm outline-none" /><button className="flex items-center gap-2 text-[10px] font-semibold tracking-widest uppercase">Subscribe <ArrowRight size={15} /></button></form></div></section>
