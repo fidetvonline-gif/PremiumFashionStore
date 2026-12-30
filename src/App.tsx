@@ -8,6 +8,15 @@ const products = [
   { name: 'Ayaba Gele Set', category: 'Celebration', price: '₦92,000', image: 'https://images.unsplash.com/photo-1632948056627-41482f69c38c?auto=format&fit=crop&w=900&q=85' },
 ]
 const nav = ['New In', 'Women', 'Men', 'Aso-Oke', 'Occasion']
+const ourApps: { name: string; href: string; current?: boolean }[] = [
+  { name: 'FideTV', href: 'https://fidetv.online' },
+  { name: 'Attendix', href: 'https://attendixv2.fidetv.online' },
+  { name: 'UKADA', href: 'https://ukada.fidetv.online' },
+  { name: 'SpicyCircle', href: 'https://spicycircle.fidetv.online' },
+  { name: 'WhatsApp Manager', href: 'https://whatsapp.fidetv.online' },
+  { name: 'Style Hub', href: 'https://fashionstore.fidetv.online', current: true },
+  { name: 'Portfolio', href: 'https://fidelissibe.fidetv.online' },
+]
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
@@ -85,7 +94,7 @@ export default function App() {
 
       <section className="textile-band border-y border-[#9a6c42]/20 px-5 py-20"><div className="mx-auto max-w-xl text-center"><p className="eyebrow text-[#7a5132]">Private access</p><h2 className="font-display mt-3 text-4xl">Join the Style Hub circle</h2><p className="mt-4 text-sm text-stone-600">New arrivals, private previews and stories from our atelier.</p><form className="mt-8 flex border-b border-stone-900" onSubmit={(event) => event.preventDefault()}><input type="email" required aria-label="Email address" placeholder="Your email address" className="min-w-0 flex-1 bg-transparent py-3 text-sm outline-none" /><button className="flex items-center gap-2 text-[10px] font-semibold tracking-widest uppercase">Subscribe <ArrowRight size={15} /></button></form></div></section>
 
-      <footer className="bg-stone-950 px-5 py-14 text-stone-200 md:px-10"><div className="mx-auto grid max-w-[1440px] gap-12 md:grid-cols-[2fr_1fr_1fr_1fr]"><div><p className="font-display text-2xl tracking-[0.14em]">STYLE HUB</p><p className="mt-4 max-w-xs text-xs leading-5 text-stone-400">Contemporary Nigerian fashion, designed in Lagos and made with intention.</p></div>{[['Client care', 'Contact', 'Delivery & returns', 'Size guide'], ['About', 'Our story', 'Craft & textiles', 'Journal'], ['Follow', 'Instagram', 'Pinterest', 'TikTok']].map(([title, ...links]) => <div key={title}><p className="mb-4 text-[10px] tracking-[0.18em] text-stone-500 uppercase">{title}</p><div className="flex flex-col gap-3">{links.map((link) => <a key={link} href="#" className="text-xs hover:text-white">{link}</a>)}</div></div>)}</div><div className="mx-auto mt-14 flex max-w-[1440px] flex-col gap-3 border-t border-white/10 pt-6 text-[10px] tracking-wide text-stone-500 sm:flex-row sm:justify-between"><span>© 2025 Style Hub · Lagos, Nigeria</span><span>NGN <ChevronDown size={11} className="inline" /></span></div></footer>
+      <footer className="bg-stone-950 px-5 py-14 text-stone-200 md:px-10"><div className="mx-auto grid max-w-[1440px] gap-12 md:grid-cols-[2fr_1fr_1fr_1fr]"><div><p className="font-display text-2xl tracking-[0.14em]">STYLE HUB</p><p className="mt-4 max-w-xs text-xs leading-5 text-stone-400">Contemporary Nigerian fashion, designed in Lagos and made with intention.</p></div>{[['Client care', 'Contact', 'Delivery & returns', 'Size guide'], ['About', 'Our story', 'Craft & textiles', 'Journal'], ['Follow', 'Instagram', 'Pinterest', 'TikTok']].map(([title, ...links]) => <div key={title}><p className="mb-4 text-[10px] tracking-[0.18em] text-stone-500 uppercase">{title}</p><div className="flex flex-col gap-3">{links.map((link) => <a key={link} href="#" className="text-xs hover:text-white">{link}</a>)}</div></div>)}</div><nav aria-label="Our Apps" className="mx-auto mt-14 flex max-w-[1440px] flex-wrap items-center gap-x-5 gap-y-3 border-t border-white/10 pt-6 text-[10px] tracking-[0.18em] text-stone-500 uppercase"><a href="https://fidetv.online/apps" className="text-stone-400 transition-colors hover:text-white">Our Apps</a>{ourApps.map((app) => <a key={app.href} href={app.href} aria-current={app.current ? 'page' : undefined} className={app.current ? 'text-white' : 'transition-colors hover:text-white'}>{app.name}</a>)}</nav><div className="mx-auto mt-8 flex max-w-[1440px] flex-col gap-3 border-t border-white/10 pt-6 text-[10px] tracking-wide text-stone-500 sm:flex-row sm:justify-between"><span>© 2025 Style Hub · Lagos, Nigeria</span><span>NGN <ChevronDown size={11} className="inline" /></span></div></footer>
     </main>
   )
 }
